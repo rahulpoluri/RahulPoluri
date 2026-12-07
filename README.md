@@ -1,26 +1,17 @@
 ![image](https://user-images.githubusercontent.com/88401843/153305697-6690f566-0d50-4b3d-93bf-d4cef297b059.png)
- # 👋 Hi, I’m @Rahul Poluri
-👀 I’m Python Developer.
-🌱 I’m currently working as a Python Developer at Smartmicrowave Sensors GmbH, Braunschweig, Germany.
-😄 I'm currently learning DevOps and Cloud tools.
+# Hi, I'm Rahul Poluri
 
-# Contact
-- **Email:** rahul.poluri1306@gmail.com
-- **LinkedIn:** https://www.linkedin.com/in/poluri-rahul/
+Backend engineer · 9 years · Python (FastAPI, Django, Flask) · based in Germany
 
-# Technical Skills
-- **Programming Languages:** Python 3.6, VBA.
-- **Web Technologies:** Django, Flask, FastAPI, Celery task queues, RestAPI, HTML, CSS, Bootstrap.
-- **Python Libraries:** Numpy, Pandas, Matpolotlib.
-- **Database Technologies:** Alembic, SqlAlchemy, MySQL and knowledge on other NoSQL databases.
-- **API Development:** Django Rest Framework, OpenAPI documentation, Postman – API Testing Tool.
-- **Testing:** Pytest, unittest, Selenium.
-- **Software Methodologies:** Agile, Scrum Framework, Test Driven Development, Micro services, Clean code principles, Design Patterns.
-- **Project Management Tools:** BMC Remedy, Bugzilla, Jira.
-- **Version Control:** GitHub, Git.
-- **Operation Systems:** Windows, Linux (Ubuntu, MacOS).
-- **Cloud and Devops Technologies:** AWS, Docker, Git, Terraform.
-- **Productivity Tools:** Pycharm, Visual Studio Code, Jupiter Notebook, Google collab.
+- At **Smartmicro** (2022–2026) I started as the only backend developer and owned the REST API
+  (FastAPI) for a new product line, used by our web UI and customers' own systems.
+  Acting product owner / team lead for 9 months; hired and mentored a second backend developer.
+- At **tonies** (2026) I worked on Toniebox production systems (Python, Django, Ansible deployments).
+- Now practising in public: system design, algorithms, and AWS / Terraform / Kubernetes.
 
-# Certifications:
-1. [HackeRank Python (Intermediate) Certificate](https://www.hackerrank.com/certificates/6bc3378b463a)
+**Core:** Python · FastAPI · Django/DRF · Flask · PostgreSQL · SQLite · SQLAlchemy/Alembic ·
+Celery · RabbitMQ · Redis · Docker · Ansible · pytest · Linux · Git
+
+**Learning:** AWS · Terraform · Kubernetes · LLM integration (RAG, agents)
+
+📫 [LinkedIn](https://www.linkedin.com/in/poluri-rahul/) · rahul.poluri1306@gmail.com
